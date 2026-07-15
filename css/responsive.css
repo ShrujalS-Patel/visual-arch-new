@@ -1,0 +1,345 @@
+/* ==========================================================================
+   RESPONSIVE DESIGN ADAPTATIONS — VISUALARCH
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. LAPTOPS AND SMALL DESKTOPS (Max 1440px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 1440px) {
+    :root {
+        --container-padding: 6vw;
+        --section-padding: 120px 0;
+    }
+    
+    .service-card {
+        padding: 50px 40px;
+        min-height: 350px;
+    }
+
+    .testimonial-card {
+        padding: 50px 40px;
+        width: 550px;
+        min-height: 350px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   2. TABLETS & SMALL NETBOOKS (Max 1024px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 1024px) {
+    :root {
+        --container-padding: 5vw;
+        --section-padding: 100px 0;
+    }
+
+    /* Site Header adjustments */
+    .site-header {
+        height: 80px;
+    }
+    
+    .main-nav {
+        display: none; /* Switch to Mobile Slide-out navigation */
+    }
+    
+    .header-cta {
+        display: none;
+    }
+    
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    /* About Section Layout Stack */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    
+    .about-sticky-wrap {
+        position: relative;
+        top: 0;
+    }
+    
+    .about-subheading {
+        margin-bottom: 35px;
+    }
+
+    .about-parallax-img-container {
+        height: 400px;
+    }
+
+    .about-story {
+        margin-bottom: 50px;
+    }
+
+    /* Featured Projects Layout Stack */
+    .projects-list {
+        gap: 80px;
+    }
+
+    .project-card.alternate-1,
+    .project-card.alternate-2 {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .project-card.alternate-2 .project-img-wrapper {
+        grid-column: 1;
+    }
+
+    .project-card.alternate-2 .project-details {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .project-card.full-width .project-details {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    /* Services Grid Columns */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        min-height: auto;
+        padding: 40px;
+    }
+
+    /* Gallery Grid Masonry adjustments */
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+    
+    .gallery-item.size-tall {
+        grid-column: span 2;
+    }
+    
+    .gallery-item.size-wide {
+        grid-column: span 4;
+    }
+    
+    .gallery-item.size-small {
+        grid-column: span 2;
+    }
+
+    /* Testimonials Horizontal Scroll */
+    .testimonial-card {
+        width: 480px;
+        padding: 40px;
+    }
+
+    /* Contact Columns Stack */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .contact-info {
+        max-width: 600px;
+    }
+
+    .contact-details-list {
+        margin-top: 30px;
+        padding-top: 30px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   3. SMALL TABLETS & PHONES (Max 768px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 768px) {
+    :root {
+        --container-padding: 6vw;
+        --section-padding: 80px 0;
+    }
+
+    /* Preloader words sizing */
+    .preloader-word {
+        font-size: 28px;
+    }
+
+    /* Hero bottom layout shifts to stack */
+    .hero-container {
+        padding-top: 140px;
+        padding-bottom: 50px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .hero-subtext {
+        max-width: 100%;
+    }
+
+    .hero-scroll-indicator {
+        align-self: center;
+    }
+
+    /* Statistics Column Stack */
+    .stats-section {
+        height: auto;
+        padding: 80px 0;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    /* Gallery Grid columns down to 2 columns */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .gallery-item.size-tall,
+    .gallery-item.size-wide,
+    .gallery-item.size-small {
+        grid-column: span 2;
+        aspect-ratio: 4 / 3;
+    }
+
+    /* Testimonials scrolling width card reduction */
+    .testimonial-card {
+        width: 80vw;
+        min-height: auto;
+    }
+
+    /* Contact form wrapper padding */
+    .contact-form-wrapper {
+        padding: 30px 20px;
+    }
+
+    /* Footer structure shift */
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .footer-logo {
+        margin-bottom: 15px;
+    }
+
+    .footer-col-title {
+        margin-bottom: 20px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   4. MOBILE DEVICES (Max 480px)
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 480px) {
+    :root {
+        --container-padding: 6vw;
+        --section-padding: 70px 0;
+    }
+
+    .site-header {
+        height: 70px;
+    }
+
+    .hero-meta {
+        display: none; /* Clean up layout on very narrow viewports */
+    }
+
+    .hero-heading {
+        margin-top: 40px;
+    }
+
+    .scroll-label {
+        display: none;
+    }
+
+    .about-pillars {
+        gap: 30px;
+        padding-top: 35px;
+    }
+
+    .project-title {
+        font-size: 26px;
+    }
+
+    .project-card.full-width .project-img-wrapper {
+        aspect-ratio: 4 / 3;
+    }
+
+    .gallery-grid {
+        gap: 15px;
+    }
+
+    .gallery-item.size-tall,
+    .gallery-item.size-wide,
+    .gallery-item.size-small {
+        aspect-ratio: 1 / 1;
+    }
+
+    .marquee-container {
+        padding: 20px 0;
+    }
+
+    .testimonial-card {
+        padding: 30px 20px;
+        width: 85vw;
+    }
+
+    .quote-icon {
+        font-size: 60px;
+    }
+
+    .testimonial-quote {
+        margin-bottom: 30px;
+    }
+
+    .contact-form {
+        gap: 25px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   5. PREFERS REDUCED MOTION ACCESSIBILITY MATCH
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-delay: -1ms !important;
+        animation-duration: 1ms !important;
+        animation-iteration-count: 1 !important;
+        background-attachment: initial !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0s !important;
+        transition-delay: 0s !important;
+    }
+
+    .custom-cursor,
+    .custom-cursor-follower {
+        display: none !important;
+    }
+
+    body {
+        cursor: auto !important;
+    }
+
+    img {
+        transform: none !important;
+        transition: none !important;
+    }
+
+    .hero-bg-img {
+        transform: none !important;
+    }
+}

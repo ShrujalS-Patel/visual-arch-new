@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VisualArch - Premium Architecture & Design Studio. Crafting sustainable, minimalist, and luxury structural art.">
+    <title>VisualArch — Modern & Minimal Architectural Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="loading">
+
+    <!-- Custom Luxury Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-bg"></div>
+        <div class="preloader-wrap">
+            <div class="preloader-words-reveal">
+                <span class="preloader-word">MINIMALISM</span>
+                <span class="preloader-word">SUSTAINABILITY</span>
+                <span class="preloader-word">STRUCTURE</span>
+                <span class="preloader-word">VISUALARCH</span>
+            </div>
+            <div class="preloader-progress">
+                <div class="progress-bar-container">
+                    <div class="progress-bar"></div>
+                </div>
+                <div class="progress-text"><span class="counter-num">0</span>%</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor Follower -->
+    <div id="custom-cursor" class="custom-cursor"></div>
+    <div id="custom-cursor-follower" class="custom-cursor-follower">
+        <span class="cursor-label">EXPLORE</span>
+    </div>
+
+    <!-- Main Scroll Content Wrapper (Lenis Smooth Scroll) -->
+    <div id="main-scroll-wrapper" class="scroll-content">
+
+        <!-- Header / Navigation -->
+        <header class="site-header">
+            <div class="header-container">
+                <a href="#hero" class="site-logo scroll-to hover-target">
+                    VISUAL<span>.</span>ARCH
+                </a>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#about" class="nav-link scroll-to hover-target">Studio</a></li>
+                        <li><a href="#projects" class="nav-link scroll-to hover-target">Projects</a></li>
+                        <li><a href="#services" class="nav-link scroll-to hover-target">Services</a></li>
+                        <li><a href="#gallery" class="nav-link scroll-to hover-target">Gallery</a></li>
+                        <li><a href="#testimonials" class="nav-link scroll-to hover-target">Reviews</a></li>
+                        <li><a href="#contact" class="nav-link scroll-to hover-target">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-cta">
+                    <a href="#contact" class="btn btn-magnetic scroll-to hover-target">
+                        <span class="btn-text">Let's Talk</span>
+                        <span class="btn-icon">
+                            <svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3.64645 11.3536C3.45118 11.5488 3.45118 11.8655 3.64645 12.0607C3.84171 12.2559 4.15829 12.2559 4.35355 12.0607L3.64645 11.3536ZM11.5 4.5C11.5 4.22386 11.2761 4 11 4L6.5 4C6.22386 4 6 4.22386 6 4.5C6 4.77614 6.22386 5 6.5 5H10.5V9C10.5 9.27614 10.7239 9.5 11 9.5C11.2761 9.5 11.5 9.27614 11.5 9L11.5 4.5ZM4.35355 12.0607L11.3536 5.06066L10.6464 4.35355L3.64645 11.3536L4.35355 12.0607Z" fill="currentColor"/>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-toggle hover-target" aria-label="Toggle Menu">
+                    <span class="line line-1"></span>
+                    <span class="line line-2"></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Mobile Menu Panel -->
+        <div class="mobile-menu">
+            <div class="mobile-menu-bg"></div>
+            <div class="mobile-menu-container">
+                <nav class="mobile-nav">
+                    <ul>
+                        <li><a href="#about" class="mobile-nav-link scroll-to">Studio</a></li>
+                        <li><a href="#projects" class="mobile-nav-link scroll-to">Projects</a></li>
+                        <li><a href="#services" class="mobile-nav-link scroll-to">Services</a></li>
+                        <li><a href="#gallery" class="mobile-nav-link scroll-to">Gallery</a></li>
+                        <li><a href="#testimonials" class="mobile-nav-link scroll-to">Reviews</a></li>
+                        <li><a href="#contact" class="mobile-nav-link scroll-to">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-info">
+                    <p class="mobile-menu-label">GET IN TOUCH</p>
+                    <a href="mailto:office@visualarch.studio" class="mobile-menu-email">office@visualarch.studio</a>
+                    <div class="mobile-menu-socials">
+                        <a href="#" class="hover-target">Instagram</a>
+                        <a href="#" class="hover-target">Pinterest</a>
+                        <a href="#" class="hover-target">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <main>
+            <!-- Hero Section -->
+            <section id="hero" class="hero-section">
+                <!-- Fullscreen Parallax Background -->
+                <div class="hero-bg-wrapper">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=90" alt="Modern Architecture Facade" class="hero-bg-img">
+                    <div class="hero-overlay"></div>
+                </div>
+
+                <div class="hero-container">
+                    <div class="hero-meta">
+                        <span class="meta-item float-elem" data-speed="-1.5">EST. 2018</span>
+                        <span class="meta-item float-elem" data-speed="1.2">52.5200° N, 13.4050° E</span>
+                    </div>
+
+                    <h1 class="hero-heading">
+                        <span class="hero-line">CRAFTING</span>
+                        <span class="hero-line outline-text">SILENT</span>
+                        <span class="hero-line">SPACES</span>
+                    </h1>
+
+                    <div class="hero-bottom">
+                        <p class="hero-subtext float-elem" data-speed="-0.8">
+                            Premium architectural concepts built with physical restraint, sustainable integrity, and visual clarity.
+                        </p>
+                        <div class="hero-scroll-indicator">
+                            <a href="#about" class="scroll-to hover-target btn-magnetic">
+                                <span class="arrow-down-wrap">
+                                    <svg class="arrow-down-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </span>
+                            </a>
+                            <span class="scroll-label">SCROLL DOWN</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="about-section">
+                <div class="section-container">
+                    <div class="about-grid">
+                        <!-- Left: Large numbers and Image -->
+                        <div class="about-left">
+                            <div class="about-sticky-wrap">
+                                <span class="section-tag animate-fade-in">01 / THE STUDIO</span>
+                                <h2 class="about-subheading anim-text-reveal">WE DESIGN BOLD MONUMENTS FOR MINIMALIST LIVING.</h2>
+                                
+                                <div class="about-parallax-img-container hover-target img-reveal-trigger">
+                                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80" alt="Minimalist Interior Staircase" class="about-parallax-img" data-parallax-y="-80">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: Story details -->
+                        <div class="about-right">
+                            <div class="about-story">
+                                <p class="lead-text anim-text-fade-up">
+                                    We believe that architecture is the silent language of structural order and visual harmony. Our goal is not just to erect buildings, but to balance raw materials with ambient light.
+                                </p>
+                                <p class="body-text anim-text-fade-up">
+                                    Founded in Berlin, our design team works globally, collaborating with visionary developers and private clients who seek physical permanence over short-term trends. We explore natural stone, exposed concrete, structural glass, and reclaimed oak to formulate shapes that respect their ecological context.
+                                </p>
+                            </div>
+
+                            <div class="about-pillars">
+                                <div class="pillar-item anim-text-fade-up">
+                                    <h3 class="pillar-title"><span>01 /</span> RAW INTEGRITY</h3>
+                                    <p class="pillar-text">Allowing materials to exist in their pure, unadorned state. Concrete, steel, and timber, details refined to absolute necessity.</p>
+                                </div>
+                                <div class="pillar-item anim-text-fade-up">
+                                    <h3 class="pillar-title"><span>02 /</span> ECOLOGICAL TENSION</h3>
+                                    <p class="pillar-text">Harnessing natural ventilation, solar passive layouts, and recycled thermal materials to design zero-emission structures.</p>
+                                </div>
+                                <div class="pillar-item anim-text-fade-up">
+                                    <h3 class="pillar-title"><span>03 /</span> STRUCTURAL SILENCE</h3>
+                                    <p class="pillar-text">Removing visual noise so that the geometry, shadows, and natural elements take center stage in the living experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Projects Section -->
+            <section id="projects" class="projects-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-tag animate-fade-in">02 / FEATURED WORK</span>
+                        <h2 class="section-title anim-text-reveal">FORM & PERMANENCE</h2>
+                    </div>
+
+                    <div class="projects-list">
+                        <!-- Project 1 (Alternating: Left Image, Right Text) -->
+                        <div class="project-card alternate-1 scroll-reveal-card hover-target">
+                            <div class="project-img-wrapper img-reveal-trigger">
+                                <a href="#" class="project-link">
+                                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="The Concrete Monolith Switzerland" class="project-img">
+                                </a>
+                            </div>
+                            <div class="project-details">
+                                <span class="project-num">01 / RESIDENTIAL</span>
+                                <h3 class="project-title">THE CONCRETE MONOLITH</h3>
+                                <p class="project-meta-desc">Vals, Switzerland — 2023</p>
+                                <a href="#" class="btn-text-only">
+                                    <span>VIEW CASE STUDY</span>
+                                    <svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="arrow-right-icon">
+                                        <path d="M8.14645 3.14645C8.34171 2.95118 8.65829 2.95118 8.85355 3.14645L12.8536 7.14645C13.0488 7.34171 13.0488 7.65829 12.8536 7.85355L8.85355 11.8536C8.65829 12.0488 8.34171 12.0488 8.14645 11.8536C7.95118 11.6583 7.95118 11.3417 8.14645 11.1464L11.2929 8H2.5C2.22386 8 2 7.77614 2 7.5C2 7.22386 2.22386 7 2.5 7H11.2929L8.14645 3.85355C7.95118 3.65829 7.95118 3.34171 8.14645 3.14645Z" fill="currentColor"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Project 2 (Alternating: Right Image, Left Text) -->
+                        <div class="project-card alternate-2 scroll-reveal-card hover-target">
+                            <div class="project-img-wrapper img-reveal-trigger">
+                                <a href="#" class="project-link">
+                                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80" alt="Oasis Glass Villa California" class="project-img">
+                                </a>
+                            </div>
+                            <div class="project-details">
+                                <span class="project-num">02 / INTERIOR</span>
+                                <h3 class="project-title">OASIS GLASS VILLA</h3>
+                                <p class="project-meta-desc">Joshua Tree, California — 2024</p>
+                                <a href="#" class="btn-text-only">
+                                    <span>VIEW CASE STUDY</span>
+                                    <svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="arrow-right-icon">
+                                        <path d="M8.14645 3.14645C8.34171 2.95118 8.65829 2.95118 8.85355 3.14645L12.8536 7.14645C13.0488 7.34171 13.0488 7.65829 12.8536 7.85355L8.85355 11.8536C8.65829 12.0488 8.34171 12.0488 8.14645 11.8536C7.95118 11.6583 7.95118 11.3417 8.14645 11.1464L11.2929 8H2.5C2.22386 8 2 7.77614 2 7.5C2 7.22386 2.22386 7 2.5 7H11.2929L8.14645 3.85355C7.95118 3.65829 7.95118 3.34171 8.14645 3.14645Z" fill="currentColor"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Project 3 (Full Width Hero Card) -->
+                        <div class="project-card full-width scroll-reveal-card hover-target">
+                            <div class="project-img-wrapper img-reveal-trigger">
+                                <a href="#" class="project-link">
+                                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80" alt="Atrium Cultural Center Tokyo" class="project-img">
+                                </a>
+                            </div>
+                            <div class="project-details">
+                                <div class="details-top">
+                                    <span class="project-num">03 / CULTURAL</span>
+                                    <h3 class="project-title">ATRIUM CULTURAL CENTER</h3>
+                                    <p class="project-meta-desc">Tokyo, Japan — 2025</p>
+                                </div>
+                                <a href="#" class="btn btn-magnetic">
+                                    <span class="btn-text">EXPLORE PROJECT</span>
+                                    <span class="btn-icon">
+                                        <svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M3.64645 11.3536C3.45118 11.5488 3.45118 11.8655 3.64645 12.0607C3.84171 12.2559 4.15829 12.2559 4.35355 12.0607L3.64645 11.3536ZM11.5 4.5C11.5 4.22386 11.2761 4 11 4L6.5 4C6.22386 4 6 4.22386 6 4.5C6 4.77614 6.22386 5 6.5 5H10.5V9C10.5 9.27614 10.7239 9.5 11 9.5C11.2761 9.5 11.5 9.27614 11.5 9L11.5 4.5ZM4.35355 12.0607L11.3536 5.06066L10.6464 4.35355L3.64645 11.3536L4.35355 12.0607Z" fill="currentColor"/>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section id="services" class="services-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-tag animate-fade-in">03 / SPECIALIZATION</span>
+                        <h2 class="section-title anim-text-reveal">OUR SERVICES</h2>
+                    </div>
+
+                    <div class="services-grid">
+                        <!-- Service Item 1 -->
+                        <div class="service-card hover-target">
+                            <div class="card-border-glow"></div>
+                            <div class="service-card-content">
+                                <div class="service-icon-wrap">
+                                    <!-- Architectural Icon -->
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3 21H21M5 21V8L12 3L19 8V21M9 21V12H15V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <span class="service-num">01</span>
+                                <h3 class="service-card-title">ARCHITECTURAL DESIGN</h3>
+                                <p class="service-card-text">Formulating structural floor plans, passive housing systems, conceptual massing, and architectural layouts that harmonize with environmental topography.</p>
+                            </div>
+                        </div>
+
+                        <!-- Service Item 2 -->
+                        <div class="service-card hover-target">
+                            <div class="card-border-glow"></div>
+                            <div class="service-card-content">
+                                <div class="service-icon-wrap">
+                                    <!-- Interior Icon -->
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4 6H20M4 12H20M4 18H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M17 15L20 18L17 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <span class="service-num">02</span>
+                                <h3 class="service-card-title">INTERIOR ART</h3>
+                                <p class="service-card-text">Curating minimalist interior spatial flows, custom-crafted fixed furniture, tactile surface selection, lighting design, and material alignments.</p>
+                            </div>
+                        </div>
+
+                        <!-- Service Item 3 -->
+                        <div class="service-card hover-target">
+                            <div class="card-border-glow"></div>
+                            <div class="service-card-content">
+                                <div class="service-icon-wrap">
+                                    <!-- Sustainable Icon -->
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12M12 6V12L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                        <path d="M12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <span class="service-num">03</span>
+                                <h3 class="service-card-title">SUSTAINABLE PLANNING</h3>
+                                <p class="service-card-text">Engineering geothermal climate integration, rainwater harvesting, net-zero carbon strategies, and high-performance insulation envelopes.</p>
+                            </div>
+                        </div>
+
+                        <!-- Service Item 4 -->
+                        <div class="service-card hover-target">
+                            <div class="card-border-glow"></div>
+                            <div class="service-card-content">
+                                <div class="service-icon-wrap">
+                                    <!-- Masterplanning Icon -->
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 20L3 17V4L9 7M9 20L15 17M9 20V7M15 17L21 20V7L15 4M15 17V4M9 7L15 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <span class="service-num">04</span>
+                                <h3 class="service-card-title">URBAN MASTERPLANNING</h3>
+                                <p class="service-card-text">Designing community integration grids, zoning systems, modern green corridors, public transit micro-links, and landscape architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="stats-section">
+                <!-- Parallax background container -->
+                <div class="stats-bg-wrapper">
+                    <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1600&q=80" alt="Brutalist Concrete Detailing" class="stats-bg-img">
+                    <div class="stats-overlay"></div>
+                </div>
+
+                <div class="section-container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number"><span class="counter" data-target="150">0</span>+</div>
+                            <div class="stat-label">PROJECTS COMPLETED</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number"><span class="counter" data-target="24">0</span></div>
+                            <div class="stat-label">INTERNATIONAL AWARDS</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number"><span class="counter" data-target="100">0</span>%</div>
+                            <div class="stat-label">SUSTAINABLE RATINGS</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery Section (Masonry) -->
+            <section id="gallery" class="gallery-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-tag animate-fade-in">04 / VISUAL DIARY</span>
+                        <h2 class="section-title anim-text-reveal">GEOMETRY IN SPACE</h2>
+                    </div>
+
+                    <div class="gallery-grid">
+                        <!-- Item 1 -->
+                        <div class="gallery-item size-tall hover-target img-reveal-trigger" data-parallax-speed="-0.5">
+                            <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80" alt="Shadows on raw concrete structure" class="gallery-img">
+                            <div class="gallery-hover-overlay">
+                                <div class="gallery-info">
+                                    <span class="gallery-num">01 / PATTERN</span>
+                                    <h4 class="gallery-title">LIGHT & SHADOW</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="gallery-item size-wide hover-target img-reveal-trigger" data-parallax-speed="0.8">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Modern concrete and glass architecture" class="gallery-img">
+                            <div class="gallery-hover-overlay">
+                                <div class="gallery-info">
+                                    <span class="gallery-num">02 / STRUCTURE</span>
+                                    <h4 class="gallery-title">VILLA SYMMETRY</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="gallery-item size-small hover-target img-reveal-trigger" data-parallax-speed="-0.3">
+                            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Luxury minimal bathroom marble detailing" class="gallery-img">
+                            <div class="gallery-hover-overlay">
+                                <div class="gallery-info">
+                                    <span class="gallery-num">03 / DETAIL</span>
+                                    <h4 class="gallery-title">CARRARA STONE</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="gallery-item size-small hover-target img-reveal-trigger" data-parallax-speed="0.4">
+                            <img src="https://images.unsplash.com/photo-1548224859-f269a846c4f3?auto=format&fit=crop&w=800&q=80" alt="Brutalist cement archway architectural element" class="gallery-img">
+                            <div class="gallery-hover-overlay">
+                                <div class="gallery-info">
+                                    <span class="gallery-num">04 / RHYTHM</span>
+                                    <h4 class="gallery-title">CONCRETE ARCHWAY</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 5 -->
+                        <div class="gallery-item size-wide hover-target img-reveal-trigger" data-parallax-speed="-0.6">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Minimalist wood cladding wall paneling" class="gallery-img">
+                            <div class="gallery-hover-overlay">
+                                <div class="gallery-info">
+                                    <span class="gallery-num">05 / TEXTURE</span>
+                                    <h4 class="gallery-title">OAK & SHADOWS</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 6 -->
+                        <div class="gallery-item size-tall hover-target img-reveal-trigger" data-parallax-speed="0.5">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80" alt="Monochrome architectural stairs design" class="gallery-img">
+                            <div class="gallery-hover-overlay">
+                                <div class="gallery-info">
+                                    <span class="gallery-num">06 / FLOW</span>
+                                    <h4 class="gallery-title">GEOMETRIC ASCENT</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section (Horizontal Scroll + Infinite Marquee) -->
+            <section id="testimonials" class="testimonials-section-wrapper">
+                <div class="marquee-container hover-target">
+                    <div class="marquee-content">
+                        <span>VISUALARCH STUDIO — CRAFTING SILENT SPACES — AWARD WINNING MODERNISM — SUSTAINABLE DESIGN — </span>
+                        <span>VISUALARCH STUDIO — CRAFTING SILENT SPACES — AWARD WINNING MODERNISM — SUSTAINABLE DESIGN — </span>
+                    </div>
+                </div>
+
+                <div class="testimonials-pin-container">
+                    <div class="section-container">
+                        <div class="section-header">
+                            <span class="section-tag animate-fade-in">05 / REVIEWS</span>
+                            <h2 class="section-title anim-text-reveal">CLIENT STORIES</h2>
+                        </div>
+                    </div>
+
+                    <!-- Horizontal Scroll Track -->
+                    <div class="horizontal-scroll-track">
+                        <div class="testimonials-slider">
+                            <!-- Card 1 -->
+                            <div class="testimonial-card hover-target">
+                                <div class="quote-icon">“</div>
+                                <p class="testimonial-quote">
+                                    VisualArch redesigned our Swiss estate with an astonishing sense of quiet symmetry. Every window frames the forest as a natural canvas, and the concrete textures feel remarkably warm.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Elena Rostova</h4>
+                                    <p class="author-title">Private Client — Vals Residence</p>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="testimonial-card hover-target">
+                                <div class="quote-icon">“</div>
+                                <p class="testimonial-quote">
+                                    Their passive engineering design integrated solar envelopes seamlessly without sacrificing glass square-footage. A landmark achievement in modernist sustainable living.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">David Vance</h4>
+                                    <p class="author-title">CEO, Vance Capital Group</p>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="testimonial-card hover-target">
+                                <div class="quote-icon">“</div>
+                                <p class="testimonial-quote">
+                                    The execution of our public cultural center was flawless. They balanced concrete structural integrity with pure natural light columns, creating an incredibly meditative community space.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Kenji Takahashi</h4>
+                                    <p class="author-title">Director, Tokyo Art Council</p>
+                                </div>
+                            </div>
+
+                            <!-- Card 4 -->
+                            <div class="testimonial-card hover-target">
+                                <div class="quote-icon">“</div>
+                                <p class="testimonial-quote">
+                                    A stellar masterplanning process. Their understanding of spatial flow, local plant biology, and zero-carbon building frameworks exceeded all our environmental standards.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4 class="author-name">Sophia Sterling</h4>
+                                    <p class="author-title">Partner, Eco-Resorts Global</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact-section">
+                <!-- Parallax background container -->
+                <div class="contact-bg-wrapper">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&q=90" alt="Minimal Concrete Geometry Background" class="contact-bg-img">
+                    <div class="contact-overlay"></div>
+                </div>
+
+                <div class="section-container">
+                    <div class="contact-grid">
+                        <!-- Left Details -->
+                        <div class="contact-info">
+                            <span class="section-tag animate-fade-in">06 / CONNECT</span>
+                            <h2 class="contact-heading anim-text-reveal">BUILD YOUR VISION WITH US.</h2>
+                            <p class="contact-desc">
+                                Whether you have a specific architectural commission or want to explore sustainable options for your commercial layout, our global team is ready to assist.
+                            </p>
+                            
+                            <div class="contact-details-list">
+                                <div class="contact-item-detail">
+                                    <h5>OFFICE</h5>
+                                    <p>Linienstraße 102, 10115 Berlin, Germany</p>
+                                </div>
+                                <div class="contact-item-detail">
+                                    <h5>INQUIRIES</h5>
+                                    <p><a href="mailto:office@visualarch.studio" class="hover-target underline-link">office@visualarch.studio</a></p>
+                                    <p><a href="tel:+493012345678" class="hover-target underline-link">+49 (30) 1234-5678</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Form -->
+                        <div class="contact-form-wrapper">
+                            <form id="portfolio-contact-form" class="contact-form" novalidate>
+                                <div class="form-group hover-target">
+                                    <input type="text" id="form-name" name="name" class="form-control" required placeholder=" ">
+                                    <label for="form-name" class="form-label">Full Name</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <div class="form-group hover-target">
+                                    <input type="email" id="form-email" name="email" class="form-control" required placeholder=" ">
+                                    <label for="form-email" class="form-label">Email Address</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <div class="form-group hover-target">
+                                    <select id="form-project" name="project" class="form-control select-control" required>
+                                        <option value="" disabled selected hidden></option>
+                                        <option value="residential">Residential Architecture</option>
+                                        <option value="interior">Interior Concepts</option>
+                                        <option value="sustainable">Sustainable Planning</option>
+                                        <option value="other">Other Collaboration</option>
+                                    </select>
+                                    <label for="form-project" class="form-label select-label">Project Interest</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <div class="form-group hover-target">
+                                    <textarea id="form-message" name="message" class="form-control textarea-control" rows="4" required placeholder=" "></textarea>
+                                    <label for="form-message" class="form-label">Message Details</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <div class="form-submit-wrap">
+                                    <button type="submit" class="btn btn-magnetic hover-target">
+                                        <span class="btn-text">SEND INQUIRY</span>
+                                        <span class="btn-icon">
+                                            <svg viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M3.64645 11.3536C3.45118 11.5488 3.45118 11.8655 3.64645 12.0607C3.84171 12.2559 4.15829 12.2559 4.35355 12.0607L3.64645 11.3536ZM11.5 4.5C11.5 4.22386 11.2761 4 11 4L6.5 4C6.22386 4 6 4.22386 6 4.5C6 4.77614 6.22386 5 6.5 5H10.5V9C10.5 9.27614 10.7239 9.5 11 9.5C11.2761 9.5 11.5 9.27614 11.5 9L11.5 4.5ZM4.35355 12.0607L11.3536 5.06066L10.6464 4.35355L3.64645 11.3536L4.35355 12.0607Z" fill="currentColor"/>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="section-container">
+                <div class="footer-top">
+                    <div class="footer-brand-col">
+                        <h3 class="footer-logo">VISUAL<span>.</span>ARCH</h3>
+                        <p class="footer-tagline font-editorial">Silent monuments for minimalist living.</p>
+                    </div>
+
+                    <div class="footer-links-col">
+                        <h5 class="footer-col-title">NAVIGATION</h5>
+                        <ul class="footer-links">
+                            <li><a href="#about" class="scroll-to hover-target">Studio</a></li>
+                            <li><a href="#projects" class="scroll-to hover-target">Projects</a></li>
+                            <li><a href="#services" class="scroll-to hover-target">Services</a></li>
+                            <li><a href="#gallery" class="scroll-to hover-target">Gallery</a></li>
+                            <li><a href="#testimonials" class="scroll-to hover-target">Reviews</a></li>
+                            <li><a href="#contact" class="scroll-to hover-target">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links-col">
+                        <h5 class="footer-col-title">SOCIALS</h5>
+                        <ul class="footer-links">
+                            <li><a href="#" class="hover-target footer-social-link">Instagram</a></li>
+                            <li><a href="#" class="hover-target footer-social-link">Pinterest</a></li>
+                            <li><a href="#" class="hover-target footer-social-link">LinkedIn</a></li>
+                            <li><a href="#" class="hover-target footer-social-link">Behance</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-middle">
+                    <h1 class="footer-massive-text">VISUALARCH</h1>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2026 VISUALARCH Studio. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#" class="hover-target">Privacy Policy</a>
+                        <a href="#" class="hover-target">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- CDN Libraries (jQuery, GSAP, Lenis) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>
